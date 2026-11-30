@@ -68,7 +68,7 @@
         <mybatis.spring.boot.version>4.1.0</mybatis.spring.boot.version>
         <mybatis.pagehelper.version>6.1.1</mybatis.pagehelper.version>
         <selenium.version>4.51.0</selenium.version>
-        <aspectjweaver.version>1.9.25.1</aspectjweaver.version>
+        <aspectjweaver.version>1.9.27</aspectjweaver.version>
         <micrometer.version>1.17.2</micrometer.version>
         <mysql.connector.version>8.0.33</mysql.connector.version>
         <mongodb.driver.sync.version>5.13.0</mongodb.driver.sync.version>
