@@ -63,7 +63,7 @@
         <spring.cloud.config.version>5.0.6</spring.cloud.config.version>
         <spring.version>7.0.9</spring.version>
         <spring.amqp.version>4.1.2</spring.amqp.version>
-        <mybatis.version>3.5.19</mybatis.version>
+        <mybatis.version>3.6.0</mybatis.version>
         <mybatis.spring.version>4.1.0</mybatis.spring.version>
         <mybatis.spring.boot.version>4.1.0</mybatis.spring.boot.version>
         <mybatis.pagehelper.version>6.1.1</mybatis.pagehelper.version>
